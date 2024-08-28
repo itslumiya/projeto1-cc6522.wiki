@@ -82,14 +82,7 @@ RF43 - O sistema deve permitir a simulação de opções de negócios, como comp
 RF44 - O sistema deve apresentar gráficos intraday e históricos das ações. <br>
 RF45 - O sistema deve apresentar informações detalhadas da ação, como valor atual, abertura, fechamento anterior, máximo e mínimo. <br>
 RF46 - O sistema deve enviar um alerta por SMS ou e-mail quando o acesso for bloqueado por excesso de tentativas. <br>
-RF47 - O sistema deve exibir a data e hora do último login do usuário. <br>alizadas para o usuário. <br>
-RF41 - O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS. <br>
-RF42 - O sistema deve incluir um “guia do iniciante” para novos usuários. <br>
-RF43 - O sistema deve permitir a simulação de opções de negócios, como compra e venda. <br>
-RF44 - O sistema deve apresentar gráficos intraday e históricos das ações. <br>
-RF45 - O sistema deve apresentar informações detalhadas da ação, como valor atual, abertura, fechamento anterior, máximo e mínimo. <br>
-RF46 - O sistema deve enviar um alerta por SMS ou e-mail quando o acesso for bloqueado por excesso de tentativas. <br>
-RF47 - O sistema deve exibir a data e hora do último login do usuário. <br>
+RF47 - O sistema deve exibir a data e hora do último login do usuário.
 
 ## Requisitos Não Funcionais (RNF's)
 RNF01 - O sistema deve garantir a segurança dos dados dos usuários, incluindo criptografia de senhas e dados sensíveis. ⮕ Segurança <br>
