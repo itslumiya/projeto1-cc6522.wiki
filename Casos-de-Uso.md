@@ -19,7 +19,7 @@ UC14 - Modificar Ordem de Venda | O sistema deve permitir a modificação de ord
 UC15 - Consultar Status de Ordem de Venda | O sistema deve permitir a consulta do status das ordens de venda (RF21)
 UC16 - Consultar Histórico de Ordens de Venda | O sistema deve permitir a consulta do histórico de ordens de venda (RF23)
 UC17 - Visualizar Ordens de Venda por Ação | O sistema deve permitir a visualização de ordens de venda relacionadas a uma ação selecionada (RF25)
-UC18 - Visualizar Carteira de Ações | O sistema deve permitir a visualização da carteira de ações do usuário (RF27), o envio de ordens de compra e venda através da tela de carteira do cliente (RF28), o agrupamento de ações na carteira (RF29) e a criação de grupos de ações (RF30)
+UC18 - Visualizar Carteira de Ações | O sistema deve permitir a visualização da carteira de ações do usuário (RF27), o envio de ordens de compra e venda através da tela de carteira do cliente (RF28),| e a criação de grupos de ações (RF30)
 UC19 - Comprar Ações Automaticamente | O sistema deve permitir a compra automática de ações fracionadas ou em lote (RF31)
 UC20 - Vender Ações Automaticamente | O sistema deve permitir a venda automática de ações fracionadas ou em lote (RF32)
 UC21 - Visualizar Extrato de Ações | O sistema deve permitir a visualização de um extrato das ações com todos os negócios realizados em um determinado período (RF34)
@@ -30,7 +30,7 @@ UC25 - Configurar Alertas de Cotação | O sistema deve permitir a configuraçã
 UC26 - Visualizar Ações | O sistema deve apresentar gráficos intraday e históricos das ações (RF44)
 UC27 - Acessar Guia do Iniciante | O sistema deve incluir um "guia do iniciante" para novos usuários (RF42)
 UC28 - Simular Negócios | O sistema deve permitir a simulação de opções de negócios, como compra e venda (RF43)
-UC29 - Emitir Aviso de Mercado Fracionário | O sistema deve emitir um aviso caso o cliente esteja negociando no mercado fracionário (RF33)
+UC29 - Agrupar ações na carteira | O sistema deve permitir o agrupamento de ações na carteira (RF29)
 
 ## Especificação dos casos de uso
 
