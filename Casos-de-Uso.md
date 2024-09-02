@@ -33,3 +33,5 @@ UC28 - Exibir Informações Detalhadas da Ação | O sistema deve apresentar inf
 UC29 - Acessar Guia do Iniciante | O sistema deve incluir um "guia do iniciante" para novos usuários (RF42)
 UC30 - Simular Negócios | O sistema deve permitir a simulação de opções de negócios, como compra e venda (RF43)
 UC31 - Emitir Aviso de Mercado Fracionário | O sistema deve emitir um aviso caso o cliente esteja negociando no mercado fracionário (RF33)
+
+## Especificação dos casos de uso
