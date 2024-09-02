@@ -92,3 +92,5 @@ UC29 - Agrupar ações na carteira | O sistema deve permitir o agrupamento de a�
 
 ![image](https://github.com/user-attachments/assets/e544ea41-547f-4fb1-a1d9-732fe8289450)
 
+## Diagrama de casos de uso
+![Projeto_modelagem drawio](https://github.com/user-attachments/assets/133df57b-d623-4772-9f9c-d46eeeb03755)
