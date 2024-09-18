@@ -64,6 +64,7 @@
             <td>
                 RF27 - O sistema deve permitir a visualização da carteira de ações do usuário <br>
                 RF28 - O envio de ordens de compra e venda através da tela de carteira do cliente <br>
+                RF29 - O sistema deve permitir o agrupamento de ações na carteira <br>
                 RF30 - A criação de grupos de ações
             </td>
         </tr>
@@ -128,12 +129,6 @@
             <td>UC16 - Simular negócios</td>
             <td>
                 RF43 - O sistema deve permitir a simulação de opções de negócios, como compra e venda
-            </td>
-        </tr>
-        <tr>
-            <td>UC17 - Agrupar ações na carteira</td>
-            <td>
-                RF29 - O sistema deve permitir o agrupamento de ações na carteira
             </td>
         </tr>
     </table>
