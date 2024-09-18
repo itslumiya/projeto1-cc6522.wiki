@@ -18,7 +18,7 @@
             <td>UC02 - Autenticar usuário</td>
             <td>
                 RF02 - O sistema deve permitir que os usuários façam login <br>
-                RF05 - O sistema deve permitir que o usuário recupere a senha por e-mail após a identificação
+                RF05 - O sistema deve permitir que o usuário recupere a senha por e-mail após a identificação <br>
                 RF46 - Enviar um alerta por SMS ou e-mail quando o acesso for bloqueado por excesso de tentativas <br>
                 RF47 - Exibir a data e hora do último login do usuário
             </td>
@@ -26,7 +26,7 @@
         <tr>
             <td>UC03 - Atualizar cadastro</td>
             <td>
-                RF07 - O sistema deve permitir que o usuário modifique seu cadastro
+                RF07 - O sistema deve permitir que o usuário modifique seu cadastro <br>
                 RF06 - O sistema deve permitir que o usuário altere sua senha, seja pelo próprio usuário ou pela área de
                 suporte
             </td>
@@ -35,13 +35,13 @@
             <td>UC04 - Visualizar Ordens de Compra por ação</td>
             <td>
                 RF08 - O sistema deve permitir o envio de ordens de compra <br>
-                RF09 - O sistema deve permitir o cancelamento de ordens de compra
-                RF11 - O sistema deve permitir a modificação de ordens de compra
-                RF12 - O sistema deve permitir a consulta do status das ordens de compra
+                RF09 - O sistema deve permitir o cancelamento de ordens de compra <br>
+                RF11 - O sistema deve permitir a modificação de ordens de compra <br>
+                RF12 - O sistema deve permitir a consulta do status das ordens de compra <br>
                 RF13 - O envio de ordens de compra por quantidade de ações ou por valor financeiro <br>
-                RF14 - O sistema deve permitir a consulta do histórico de ordens de compra
+                RF14 - O sistema deve permitir a consulta do histórico de ordens de compra <br>
                 RF15 - O envio de ordens de compra a mercado <br>
-                RF16 - O sistema deve permitir a visualização de ordens de compra relacionadas a uma ação selecionada
+                RF16 - O sistema deve permitir a visualização de ordens de compra relacionadas a uma ação selecionada <br>
                 RF17 - O envio de ordens de compra com gatilho
             </td>
         </tr>
@@ -90,8 +90,7 @@
         <tr>
             <td>UC10 - Negociar rapidamente</td>
             <td>
-                RF37 - O sistema deve incluir um botão de "negócio rápido" para ações que estão na carteira do usuário
-                <br>
+                RF37 - O sistema deve incluir um botão de "negócio rápido" para ações que estão na carteira do usuário <br>
                 RF39 - Incluir um botão de "negócio rápido" para ações com as maiores altas ou baixas
             </td>
         </tr>
