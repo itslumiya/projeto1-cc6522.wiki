@@ -49,13 +49,13 @@
             <td>UC05 - Visualizar Ordens de Venda por ação</td>
             <td>
                 RF18 - O sistema deve permitir o envio de ordens de venda <br>
-                RF19 - O sistema deve permitir o cancelamento de ordens de venda
-                RF20 - O sistema deve permitir a modificação de ordens de venda
-                RF21 - O sistema deve permitir a consulta do status das ordens de venda
+                RF19 - O sistema deve permitir o cancelamento de ordens de venda <br>
+                RF20 - O sistema deve permitir a modificação de ordens de venda <br>
+                RF21 - O sistema deve permitir a consulta do status das ordens de venda <br>
                 RF22 - O envio de ordens de venda por quantidade de ações ou por valor financeiro <br>
-                RF23 - O sistema deve permitir a consulta do histórico de ordens de venda
+                RF23 - O sistema deve permitir a consulta do histórico de ordens de venda <br>
                 RF24 - O envio de ordens de venda a mercado <br>
-                RF25 - O sistema deve permitir a visualização de ordens de venda relacionadas a uma ação selecionada
+                RF25 - O sistema deve permitir a visualização de ordens de venda relacionadas a uma ação selecionada <br>
                 RF26 - O envio de ordens de venda com gatilho
             </td>
         </tr>
