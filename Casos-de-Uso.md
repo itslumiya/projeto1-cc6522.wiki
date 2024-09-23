@@ -1075,4 +1075,5 @@
     </table>
 
 ## Diagrama de casos de uso
-![Projeto_modelagem drawio](https://github.com/user-attachments/assets/133df57b-d623-4772-9f9c-d46eeeb03755)
+![Projeto_modelagem drawio](https://github.com/user-attachments/assets/c578b65f-e1c6-442d-b93d-da232af577e9)
+
