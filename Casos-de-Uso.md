@@ -1022,58 +1022,7 @@
             </td>
         </tr>
     </table>
-    <table>
-        <tr>
-            <th colspan="2">UC17 - Agrupamento de ações na carteira</th>
-        </tr>
-        <tr>
-            <td>Identificação</td>
-            <td>UC17 - Agrupamento de ações na carteira</td>
-        </tr>
-        <tr>
-            <td>Descrição</td>
-            <td>Permitir que usuários consigam agrupar ações na carteira de maneira personalizada</td>
-        </tr>
-        <tr>
-            <td>Atores</td>
-            <td>Usuário</td>
-        </tr>
-        <tr>
-            <td>Pré-condição</td>
-            <td>Usuário cadastrado e autenticado e usuário possuir ações na carteira</td>
-        </tr>
-        <tr>
-            <td>Pós-condição</td>
-            <td>Usuário cria um agrupamento personalizado de ações</td>
-        </tr>
-        <tr>
-            <td>Fluxo principal</td>
-            <td>
-                <ol>
-                    <li>O usuário acessa a carteira de ações</li>
-                    <li>O sistema exibe a carteira de ações</li>
-                    <li>O usuário seleciona a opção de criar grupo de ações</li>
-                    <li>O sistema retorna uma ferramenta para criar grupos</li>
-                    <li>O usuário seleciona as ações que deseja agrupar</li>
-                    <li> O usuário confirma a criação do grupo</li>
-                    <li>O sistema salva o grupo criado pelo usuário</li>
-                </ol>
-            </td>
-        </tr>
-        <tr>
-            <td>Fluxo alternativo</td>
-            <td>
-                Não há
-            </td>
-        </tr>
-        <tr>
-            <td>Fluxo de exceção</td>
-            <td>
-                Não há
-            </td>
-        </tr>
-    </table>
-
+    
 ## Diagrama de casos de uso
 ![Projeto_modelagem drawio](https://github.com/user-attachments/assets/d728737e-2c0a-487f-8d50-c5cc08920002)
 
