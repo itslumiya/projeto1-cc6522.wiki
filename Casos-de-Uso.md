@@ -1022,8 +1022,5 @@
             </td>
         </tr>
     </table>
-    
-## Diagrama de casos de uso
-![Projeto_modelagem drawio](https://github.com/user-attachments/assets/d728737e-2c0a-487f-8d50-c5cc08920002)
 
 
