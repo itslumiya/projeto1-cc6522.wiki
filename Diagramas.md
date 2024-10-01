@@ -30,6 +30,7 @@
 ### UC11 - Visualizar ações com maiores altas e baixas
 
 ### UC12 - Receber sugestões personalizadas
+![image](https://github.com/user-attachments/assets/043522cb-9a18-43ee-ac30-bcf71bf51d1b)
 
 ### UC13 - Configurar alertas de cotação
 
