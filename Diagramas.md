@@ -8,34 +8,49 @@
 # Diagrama de Sequências
 
 ### UC01 - Cadastrar usuário
+<img src="" width="500">
 
 ### UC02 - Autenticar usuário
+<img src="" width="500">
 
 ### UC03 - Atualizar cadastro
+<img src="" width="500">
 
 ### UC04 - Visualizar Ordens de Compra por ação
+<img src="https://github.com/user-attachments/assets/30301352-1a53-4e20-b37b-f7341726e795" width="500">
 
 ### UC05 - Visualizar Ordens de Venda por ação
+<img src="https://github.com/user-attachments/assets/c65794a3-67cd-4f6f-81ae-0d9597e8fdad" width="500">
 
 ### UC06 - Visualizar carteira de ações
+<img src="" width="500">
 
 ### UC07 - Comprar ações automaticamente
+<img src="" width="500">
 
 ### UC08 - Vender ações automaticamente
+<img src="" width="500">
 
 ### UC09 - Visualizar extrato de ações
+<img src="" width="500">
 
 ### UC10 - Negociar rapidamente
+<img src="" width="500">
 
 ### UC11 - Visualizar ações com maiores altas e baixas
+<img src="" width="500">
 
 ### UC12 - Receber sugestões personalizadas
-<img src="https://github.com/user-attachments/assets/175dceb5-3453-4dd8-aa64-05298f809fbe" width="500">
+<img src="https://github.com/user-attachments/assets/fc782e04-fa5f-4983-a005-f0cdb895f180" width="500">
 
 ### UC13 - Configurar alertas de cotação
+<img src="https://github.com/user-attachments/assets/c1241d86-87f1-4761-a873-edc46bd56f2d" width="500">
 
 ### UC14 - Visualizar ações
+<img src="https://github.com/user-attachments/assets/546b69e0-efa6-4ae8-87a3-4b55eae50631" width="500">
 
 ### UC15 - Acessar guia do iniciante
+<img src="https://github.com/user-attachments/assets/005bfbfd-e9da-4edf-94bb-c62fd45ec478" width="500">
 
 ### UC16 - Simular negócios
+<img src="https://github.com/user-attachments/assets/7e9264d4-a3de-4804-bd7b-e21c79c96530" width="500">
