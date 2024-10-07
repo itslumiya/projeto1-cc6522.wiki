@@ -26,19 +26,19 @@
 <img src="" width="500">
 
 ### UC07 - Comprar ações automaticamente
-<img src="![image](https://github.com/user-attachments/assets/3b30fc71-fb8e-4a04-b817-dd040c52420d)" width="500">
+<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df)" width="500">
 
 ### UC08 - Vender ações automaticamente
-<img src="![image](https://github.com/user-attachments/assets/3b30fc71-fb8e-4a04-b817-dd040c52420d)" width="500">
+<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df)" width="500">
 
 ### UC09 - Visualizar extrato de ações
-<img src="![image](https://github.com/user-attachments/assets/82457871-f02e-4295-9099-e274655546af)" width="500">
+<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/2ae1ec30-ff41-4f85-951e-fd3c858dadb1)" width="500">
 
 ### UC10 - Negociar rapidamente
 <img src="" width="500">
 
 ### UC11 - Visualizar ações com maiores altas e baixas
-<img src="![image](https://github.com/user-attachments/assets/166ad97b-2706-47fe-b5b5-b2d0673cf1a9)" width="500">
+<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/2dda75df-0fd2-4f19-af73-bfa0a286e57e)" width="500">
 
 ### UC12 - Receber sugestões personalizadas
 <img src="https://github.com/user-attachments/assets/fc782e04-fa5f-4983-a005-f0cdb895f180" width="500">
