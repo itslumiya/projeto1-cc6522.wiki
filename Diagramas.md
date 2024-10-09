@@ -23,7 +23,7 @@
 <img src="https://github.com/user-attachments/assets/c65794a3-67cd-4f6f-81ae-0d9597e8fdad" width="500">
 
 ### UC06 - Visualizar carteira de ações
-<img src="" width="500">
+<img src="https://github.com/user-attachments/assets/f87d85a6-8e06-429c-ba21-e0defa5f779e" width="500">
 
 ### UC07 - Comprar ações automaticamente
 <img src="https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df" width="500">
@@ -35,7 +35,7 @@
 <img src="https://github.com/user-attachments/assets/2ae1ec30-ff41-4f85-951e-fd3c858dadb1" width="500">
 
 ### UC10 - Negociar rapidamente
-<img src="" width="500">
+<img src="https://github.com/user-attachments/assets/be0462be-5bef-438e-99d9-56079922e898" width="500">
 
 ### UC11 - Visualizar ações com maiores altas e baixas
 <img src="https://github.com/user-attachments/assets/2dda75df-0fd2-4f19-af73-bfa0a286e57e" width="500">
