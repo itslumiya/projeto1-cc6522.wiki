@@ -14,7 +14,7 @@
 <img src="https://github.com/user-attachments/assets/014d344a-ab73-4cb2-836f-5a6391d36928" width="500">
 
 ### UC03 - Atualizar cadastro
-<img src="" width="500">
+<img src="https://github.com/user-attachments/assets/17a487ae-69a7-40e0-b30b-84e2db0d0def" width="500">
 
 ### UC04 - Visualizar Ordens de Compra por ação
 <img src="https://github.com/user-attachments/assets/30301352-1a53-4e20-b37b-f7341726e795" width="500">
