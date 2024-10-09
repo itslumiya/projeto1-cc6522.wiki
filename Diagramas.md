@@ -8,9 +8,7 @@
 # Diagrama de Sequências
 
 ### UC01 - Cadastrar usuário
-<img src="
-![image](https://github.com/user-attachments/assets/efbec219-e306-46de-9043-4f93a020687f)
-" width="500">
+<img src="https://github.com/user-attachments/assets/efbec219-e306-46de-9043-4f93a020687f" width="500">
 
 ### UC02 - Autenticar usuário
 <img src="" width="500">
@@ -28,19 +26,19 @@
 <img src="" width="500">
 
 ### UC07 - Comprar ações automaticamente
-<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df)" width="500">
+<img src="https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df" width="500">
 
 ### UC08 - Vender ações automaticamente
-<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df)" width="500">
+<img src="https://github.com/user-attachments/assets/0ac05e2b-2601-44ce-9253-8a95c9a873df" width="500">
 
 ### UC09 - Visualizar extrato de ações
-<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/2ae1ec30-ff41-4f85-951e-fd3c858dadb1)" width="500">
+<img src="https://github.com/user-attachments/assets/2ae1ec30-ff41-4f85-951e-fd3c858dadb1" width="500">
 
 ### UC10 - Negociar rapidamente
 <img src="" width="500">
 
 ### UC11 - Visualizar ações com maiores altas e baixas
-<img src="![Screenshot 2024-10-06 at 23 12 18](https://github.com/user-attachments/assets/2dda75df-0fd2-4f19-af73-bfa0a286e57e)" width="500">
+<img src="https://github.com/user-attachments/assets/2dda75df-0fd2-4f19-af73-bfa0a286e57e" width="500">
 
 ### UC12 - Receber sugestões personalizadas
 <img src="https://github.com/user-attachments/assets/fc782e04-fa5f-4983-a005-f0cdb895f180" width="500">
