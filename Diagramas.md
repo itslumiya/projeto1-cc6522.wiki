@@ -8,7 +8,7 @@
 # Diagrama de Sequências
 
 ### UC01 - Cadastrar usuário
-<img src="https://github.com/user-attachments/assets/efbec219-e306-46de-9043-4f93a020687f" width="500">
+<img src="https://github.com/user-attachments/assets/71fbf262-eab2-4c24-83df-d9c984e68cc8" width="500">
 
 ### UC02 - Autenticar usuário
 <img src="" width="500">
