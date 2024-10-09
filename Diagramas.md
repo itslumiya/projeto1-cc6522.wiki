@@ -1,5 +1,5 @@
 # Diagrama de casos de uso
-![Projeto_modelagem drawio](https://github.com/user-attachments/assets/d728737e-2c0a-487f-8d50-c5cc08920002)
+<img width="660" alt="image" src="https://github.com/user-attachments/assets/16d18dbb-1dcc-44bd-b434-6e2ffb6b94ba">
 
 # Diagrama de Classes
 
