@@ -58,7 +58,7 @@
 # Diagrama de Estados
 
 ### Alerta
-<img src="https://github.com/user-attachments/assets/60d76369-e8f4-42cb-8e2c-abd80a80ec1b" width="1000">
+<img src="https://github.com/user-attachments/assets/599ac78e-40ff-4a60-995e-030986c72794" width="1000">
 
 ### Ordem
 ![diagramaDeEstados drawio](https://github.com/user-attachments/assets/3c52a284-d8d2-4bf9-96f9-e1ecc60cb9d0)
