@@ -2,7 +2,7 @@
 <img width="660" alt="image" src="https://github.com/user-attachments/assets/16d18dbb-1dcc-44bd-b434-6e2ffb6b94ba">
 
 # Diagrama de Classes
-![DiagramaDeClasse drawio](https://github.com/user-attachments/assets/be222722-534f-4e8e-a28a-0594ac59ce4c)
+![DiagramaDeClasse drawio](https://github.com/user-attachments/assets/78b41bed-b68d-42d0-95df-510230da7bb4)
 
 # Diagrama de Sequências
 
