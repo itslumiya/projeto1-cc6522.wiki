@@ -64,3 +64,9 @@
 
 ### Operação automática
 <img src="https://github.com/user-attachments/assets/2973bc2e-3822-49b6-a4e5-ebc092f24426" width="1000">
+
+### Carteira
+<img src="https://github.com/user-attachments/assets/a165ff22-51aa-495d-ba40-56b0f52fef7b" width="1000">
+
+### Usuario
+<img src="https://github.com/user-attachments/assets/390b3e51-7373-4dca-9e73-41f37ec16ec1" width="1000">
