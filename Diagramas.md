@@ -62,3 +62,6 @@
 
 ### Ordem
 ![diagramaDeEstados drawio](https://github.com/user-attachments/assets/3c52a284-d8d2-4bf9-96f9-e1ecc60cb9d0)
+
+### Operação automática
+<img src="https://github.com/user-attachments/assets/2973bc2e-3822-49b6-a4e5-ebc092f24426" width="1000">
