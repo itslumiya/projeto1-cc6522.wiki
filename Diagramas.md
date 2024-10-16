@@ -50,7 +50,7 @@
 <img src="https://github.com/user-attachments/assets/546b69e0-efa6-4ae8-87a3-4b55eae50631" width="500">
 
 ### UC15 - Acessar guia do iniciante
-<img src="https://github.com/user-attachments/assets/005bfbfd-e9da-4edf-94bb-c62fd45ec478" width="500">
+<img src="https://github.com/user-attachments/assets/b406ab6d-6256-4ee3-83fc-7804d20df911" width="500">
 
 ### UC16 - Simular negócios
 <img src="https://github.com/user-attachments/assets/7e9264d4-a3de-4804-bd7b-e21c79c96530" width="500">
