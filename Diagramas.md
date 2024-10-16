@@ -3,7 +3,7 @@
 
 # Diagrama de Classes
 
-![image](https://github.com/user-attachments/assets/9ca8b884-588f-4533-99cb-a56306b29a8e)
+![DiagramaDeClasse drawio](https://github.com/user-attachments/assets/1a184c84-b338-4c7d-b2dc-5aa1f93b0e3f)
 
 # Diagrama de Sequências
 
