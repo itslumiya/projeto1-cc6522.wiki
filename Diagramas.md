@@ -54,3 +54,8 @@
 
 ### UC16 - Simular negócios
 <img src="https://github.com/user-attachments/assets/7e9264d4-a3de-4804-bd7b-e21c79c96530" width="500">
+
+# Diagrama de Estados
+
+### Alerta
+<img src="https://github.com/user-attachments/assets/f75f2d5e-4d2f-4781-b5e0-5ba3788aec50" width="500">
