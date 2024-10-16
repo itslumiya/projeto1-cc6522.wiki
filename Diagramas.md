@@ -58,4 +58,4 @@
 # Diagrama de Estados
 
 ### Alerta
-<img src="https://github.com/user-attachments/assets/f75f2d5e-4d2f-4781-b5e0-5ba3788aec50" width="1000">
+<img src="https://github.com/user-attachments/assets/60d76369-e8f4-42cb-8e2c-abd80a80ec1b" width="1000">
