@@ -57,19 +57,19 @@
 # Diagrama de Estados
 
 ### Alerta
-<img src="https://github.com/user-attachments/assets/599ac78e-40ff-4a60-995e-030986c72794" width="1000">
+<img src="https://github.com/user-attachments/assets/599ac78e-40ff-4a60-995e-030986c72794" width="500">
 
 ### Ordem
 ![diagramaDeEstados drawio](https://github.com/user-attachments/assets/3c52a284-d8d2-4bf9-96f9-e1ecc60cb9d0)
 
 ### Operação automática
-<img src="https://github.com/user-attachments/assets/2973bc2e-3822-49b6-a4e5-ebc092f24426" width="1000">
+<img src="https://github.com/user-attachments/assets/2973bc2e-3822-49b6-a4e5-ebc092f24426" width="500">
 
 ### Carteira
-<img src="https://github.com/user-attachments/assets/a165ff22-51aa-495d-ba40-56b0f52fef7b" width="1000">
+<img src="https://github.com/user-attachments/assets/a165ff22-51aa-495d-ba40-56b0f52fef7b" width="500">
 
 ### Usuario
-<img src="https://github.com/user-attachments/assets/390b3e51-7373-4dca-9e73-41f37ec16ec1" width="1000">
+<img src="https://github.com/user-attachments/assets/390b3e51-7373-4dca-9e73-41f37ec16ec1" width="500">
 
 # Diagrama de Atividades
 
