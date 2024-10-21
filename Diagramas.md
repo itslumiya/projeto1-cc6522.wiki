@@ -70,3 +70,8 @@
 
 ### Usuario
 <img src="https://github.com/user-attachments/assets/390b3e51-7373-4dca-9e73-41f37ec16ec1" width="1000">
+
+# Diagrama de Atividades
+
+### Cadastro de Usuário
+<img src="https://github.com/user-attachments/assets/09ead888-0654-4de1-84be-2a14506d5a96" width="1000">
