@@ -76,5 +76,11 @@
 ### Cadastro de Usuário
 <img src="https://github.com/user-attachments/assets/09ead888-0654-4de1-84be-2a14506d5a96" width="1000">
 
+### Depositar
+<img src="https://github.com/user-attachments/assets/442118a7-890f-4c98-adcd-50528e86f8b6" width="1000">
+
 ### Visualizar carteira
 <img src="https://github.com/user-attachments/assets/b37c654d-5ab8-4482-803d-972005ceef48" width="1000">
+
+### Ordem de compra
+<img src="https://github.com/user-attachments/assets/45d1d0da-9fd8-42a9-b5d7-7a7909dc339d" width="1000">
