@@ -75,3 +75,6 @@
 
 ### Cadastro de Usuário
 <img src="https://github.com/user-attachments/assets/09ead888-0654-4de1-84be-2a14506d5a96" width="1000">
+
+### Visualizar carteira
+<img src="https://github.com/user-attachments/assets/b37c654d-5ab8-4482-803d-972005ceef48" width="1000">
